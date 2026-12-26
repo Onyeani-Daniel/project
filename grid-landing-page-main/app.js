@@ -4,7 +4,7 @@ const menu = document.querySelector('ul')
 const img = document.querySelector('img')
 
 const menuIcon = 'assets/images/icon-menu.svg'
-let close = 'assets/images/icon-close.svg'
+const close = 'assets/images/icon-close.svg'
 
 dropdownOpen.addEventListener('click', () =>{
     menu.classList.toggle('dropdown')
