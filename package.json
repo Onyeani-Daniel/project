@@ -1,0 +1,12 @@
+{
+  "devDependencies": {
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "postcss-cli": "^12.0.0",
+    "postcss-nested": "^9.0.1",
+    "postcss-nesting": "^14.0.3"
+  },
+  "scripts": {
+    "build-css": "postcss grid-landing-page-main/style.css -o grid-landing-page-main/dist/style.css"
+  }
+}
