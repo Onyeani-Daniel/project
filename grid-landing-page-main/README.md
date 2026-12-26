@@ -19,8 +19,8 @@ This is a solution to the [Grid landing page challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [solution URL](https://github.com/Onyeani-Daniel/project.git)
+- Live Site URL: [live site URL](https://grid-landing-page.vercel.app)
 
 ## My process
 - Started by drafting outthe page layout for both mobile and desktop
@@ -48,7 +48,6 @@ Like i said in the previous topic, i'll continue my mastery on clip-paths in css
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
 - Frontend Mentor - [@Onyeani-Daniel](https://www.frontendmentor.io/profile/Onyeani-Daniel)
 - Twitter - [@Thecol_d_ev](https://www.twitter.com/Thecol_d_ev)
 
